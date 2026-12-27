@@ -9,6 +9,14 @@ commands/       one script per command, named as it appears in Tinycast
 
 ## Commands
 
+### System
+
+| Command | Does |
+| --- | --- |
+| `toggle-natural-scrolling` | Flips natural scrolling for mouse and trackpad |
+
+### Dictation
+
 These run on Apple's on-device model through [`apfel`](https://formulae.brew.sh/formula/apfel). They read the clipboard and write the result back, so Tinycast needs no Accessibility permission.
 
 | Command | Does |
